@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Stories | ZewdituMeshesa Children & Family Care</title>
+    <meta name="description" content="Stories and updates from ZewdituMeshesa: children, Familys, volunteers, and impact highlights." />
+    <link rel="stylesheet" href="../css/styles.css" />
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <div class="brand">
+                <div class="logo" aria-hidden="true">ZM</div>
+                <div>
+                    <h1 class="site-title">ZewdituMeshesa</h1>
+                    <p class="site-subtitle">Children &amp; Family Care</p>
+                </div>
+            </div>
+
+
+            <!-- Navigation (Fixed Relative Links) -->
+            <nav class="site-nav" id="mobileNav">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../about/index.html">About</a></li>
+                    <li><a href="../sponsor/index.html">Sponsor/Donate</a></li>
+                    <li><a href="../impact.html">Impact</a></li>
+                    <li><a href="../events.html">Events</a></li>
+                    <li><a href="../stories/index.html">Stories</a></li>
+                    <li><a href="../get-involved/index.html">Get Involved</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Donate Button (Above the Fold) -->
+            <a class="btn primary donate-btn" href="../sponsor/index.html">
+        Donate
+      </a>
+
+            <!-- Burger Button -->
+            <button id="burger" class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+                <span class="burger-bar"></span>
+                <span class="burger-bar"></span>
+                <span class="burger-bar"></span>
+            </button>
+
+        </div>
+    </header>
+
+    <main id="main">
+
+        <!-- Hero Section -->
+        <section class="section">
+            <div class="wrap">
+
+                <h2 class="section-title">Stories</h2>
+
+                <!-- Added Visual Image -->
+                <div class="photo-frame">
+                    <img src="../images/IMG_3266.JPG" alt="Community outreach and support" class="photo-frame">
+                </div>
+
+
+                <p class="section-lead">
+                    Read updates and stories shared respectfully with permission. These highlights reflect the real impact of your support.
+                </p>
+
+                <!-- CTA Above Fold -->
+                <div class="cta-row">
+                    <a class="btn primary" href="../sponsor/index.html">Donate Now</a>
+                    <a class="btn" href="../impact.html">View Impact</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Story Cards -->
+        <section class="section alt">
+            <div class="wrap">
+
+                <h2 class="section-title">Latest Updates</h2>
+
+                <div class="grid two">
+
+                    <article class="card">
+                        <h3>Volunteer Spotlight</h3>
+                        <p class="fineprint">April 12, 2026</p>
+                        <p>A short highlight of volunteer service and community outreach efforts.</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Monthly Impact Update</h3>
+                        <p class="fineprint">April 1, 2026</p>
+                        <p>A summary of how sponsorship support provided essentials and care.</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Child Profile Story</h3>
+                        <p class="fineprint">March 20, 2026</p>
+                        <p>A respectful update shared with permission from a sponsored child.</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Family Care Update</h3>
+                        <p class="fineprint">March 10, 2026</p>
+                        <p>An update about dignity-focused Family support and care.</p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+
+            <div>
+                <h2 class="footer-title">Contact</h2>
+                <p class="footer-text">
+                    <strong>Email:</strong>
+                    <a href="mailto:ZewdituMeshesa@example.com">ZewdituMeshesa@example.com</a><br>
+                    <strong>Phone:</strong>
+                    <a href="tel:15553361800">(555) 336-1800</a>
+                </p>
+            </div>
+
+            <div>
+                <h2 class="footer-title">Quick Links</h2>
+                <ul class="footer-links">
+                    <li><a href="../sponsor/index.html">Sponsor/Donate</a></li>
+                    <li><a href="../impact.html">Impact</a></li>
+                    <li><a href="../get-involved/index.html">Volunteer</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="wrap footer-bottom">
+            <p>© <span id="year"></span> ZewdituMeshesa Children & Family Care</p>
+        </div>
+
+    </footer>
+
+    <!-- Stable JS -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const burger = document.getElementById("burger");
+            const nav = document.getElementById("mobileNav");
+
+            if (burger && nav) {
+                burger.addEventListener("click", function() {
+                    nav.classList.toggle("active");
+                });
+            }
+
+            document.getElementById("year").textContent =
+                new Date().getFullYear();
+        });
+    </script>
+
+</body>
+
+</html>

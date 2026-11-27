@@ -3,266 +3,247 @@
 
 <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#8b1f2a" />
-    <title>Emma Zewditu Orphaned Children Fund</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Pinyon+Script&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ZewdituMeshesa Children &amp; Family Care</title>
+    <meta name="description" content="ZewdituMeshesa Children & Family Care connects sponsors and volunteers with children and Familys in need through simple, respectful, and transparent support." />
+    <link rel="stylesheet" href="css/styles.css" />
 </head>
 
 <body>
     <a class="skip-link" href="#main">Skip to main content</a>
 
-    <div class="phone">
-
-        <!-- HEADER -->
-        <header class="site-header">
-            <a class="brand" href="#main">
-                <span class="brand-mark" aria-hidden="true">
-                    <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
-                        <circle cx="24" cy="24" r="22" fill="none" stroke="#c89a3a" stroke-width="1.5"/>
-                        <path d="M24 34 C 12 26, 12 16, 18 14 C 22 13, 24 16, 24 18 C 24 16, 26 13, 30 14 C 36 16, 36 26, 24 34 Z" fill="#8b1f2a"/>
-                    </svg>
-                </span>
-                <span class="brand-text">
-                    <span class="brand-name">Emma Zewditu</span>
-                <span class="brand-sub">Orphaned Children Fund</span>
-                </span>
-            </a>
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <div class="brand">
+                <div class="logo" aria-hidden="true">ZM</div>
+                <div>
+                    <h1 class="site-title">ZewdituMeshesa</h1>
+                    <p class="site-subtitle">Children &amp; Family Care Denver Branch</p>
+                </div>
+            </div>
 
             <button id="burger" class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
-                <span></span><span></span><span></span>
+                <span class="burger-bar"></span>
+                <span class="burger-bar"></span>
+                <span class="burger-bar"></span>
             </button>
-        </header>
 
-        <!-- DROPDOWN NAV -->
-        <nav id="primary-nav" class="site-nav" aria-label="Primary navigation">
-            <ul>
-                <li><a href="#main" aria-current="page">Home</a></li>
-                <li><a href="#about">About Us</a></li>
-                <li><a href="#work">Our Work</a></li>
-                <li><a href="#events">Events</a></li>
-                <li><a href="#reports">Reports</a></li>
-                <li><a href="#involved">Get Involved</a></li>
-                <li><a href="#contact">Contact</a></li>
-                <li class="nav-donate">
-                    <a href="#donate" class="btn-donate-nav">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 C 4 14, 4 7, 8 6 C 11 5.5, 12 8, 12 9 C 12 8, 13 5.5, 16 6 C 20 7, 20 14, 12 21 Z" fill="currentColor"/></svg> Donate Now
-                    </a>
-                </li>
-            </ul>
-        </nav>
+            <nav id="primary-nav" class="site-nav" aria-label="Primary navigation">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="about/index.html">About</a></li>
+                    <li><a href="sponsor/index.html">Sponsor/Donate</a></li>
+                    <li><a href="impact.html">Impact</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="stories/index.html">Stories</a></li>
+                    <li><a href="get-involved/index.html">Get Involved</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
-        <main id="main">
+    <main id="main">
+        <!-- HERO -->
+        <section class="hero">
+            <div class="wrap hero-inner">
+                <div class="hero-copy">
+                    <h2>Make giving simple, respectful, and trustworthy.</h2>
+                    <!-- <div class="photo-frame">
+                        <img src="images/IMG_9827.JPG" alt="ZewdituMeshesa community moment" width="1500" height="1000" loading="lazy">
+                    </div> -->
 
-            <!-- HERO -->
-            <section class="hero">
-                <div class="dove" aria-hidden="true">
-                    <svg viewBox="0 0 120 100" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M20 70 Q10 60 14 48 Q24 38 40 42 Q50 30 70 32 Q90 30 100 42 Q108 50 100 60 Q90 68 70 64 Q60 72 40 72 Q28 76 20 70 Z" fill="#fff" stroke="#c89a3a" stroke-width="0.8"/>
-                        <circle cx="92" cy="44" r="2" fill="#1a1a1a"/>
-                    </svg>
+                    <!-- Carousel -->
+                    <section class="section">
+                        <div class="wrap">
+                            <div class="carousel" id="hero-carousel" aria-roledescription="carousel" aria-label="Featured stories">
+
+                                <div class="carousel-track">
+                                    <div class="carousel-slide" aria-roledescription="slide" aria-label="1 of 3">
+                                        <img src="images/Kids.jpeg" alt="Community gathering" class="carousel-img">
+                                        <div class="carousel-caption">Community gathering this spring</div>
+                                    </div>
+                                    <div class="carousel-slide" aria-roledescription="slide" aria-label="2 of 3">
+                                        <img src="images/KesisAbeba.jpeg" alt="Volunteers preparing supplies" class="carousel-img">
+                                        <div class="carousel-caption">Volunteers preparing care kits</div>
+                                    </div>
+                                    <div class="carousel-slide" aria-roledescription="slide" aria-label="3 of 3">
+                                        <img src="images/GraduKids.jpeg" alt="Family receiving support" class="carousel-img">
+                                        <div class="carousel-caption">Sponsorship in action</div>
+                                    </div>
+                                </div>
+
+                                <button class="carousel-arrow prev" type="button" aria-label="Previous slide">&#8249;</button>
+                                <button class="carousel-arrow next" type="button" aria-label="Next slide">&#8250;</button>
+
+                                <div class="carousel-dots" role="tablist" aria-label="Slides">
+                                    <button class="carousel-dot" type="button" aria-label="Go to slide 1" aria-current="true"></button>
+                                    <button class="carousel-dot" type="button" aria-label="Go to slide 2"></button>
+                                    <button class="carousel-dot" type="button" aria-label="Go to slide 3"></button>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <p>
+                        ZewdituMeshesa supports orphaned children and familys who cannot support themselves by providing essentials like food, shelter, school supplies, and basic necessities.
+                    </p>
+
+                    <div class="cta-row" aria-label="Primary actions">
+                        <a class="btn primary" href="sponsor/index.html">Sponsor ($25/month)</a>
+                        <a class="btn" href="sponsor/index.html#one-time">One-time donation</a>
+                        <a class="btn" href="get-involved/index.html">Volunteer</a>
+                    </div>
+
+                    <p class="fineprint">
+                        Sponsorship is <strong>$25/month per child or family</strong> (subscription). One-time giving is also available.
+                    </p>
                 </div>
 
-                <div class="divider" aria-hidden="true">
-                    <span class="d-line"></span><span class="d-heart">&#9829;</span><span class="d-line"></span>
+                <aside class="hero-card" aria-label="Quick highlights">
+                    <h3>Quick Highlights</h3>
+                    <ul class="checklist">
+                        <li>View individual profiles and choose who to support</li>
+                        <li>Transparent use of funds and regular impact updates</li>
+                        <li>Volunteer opportunities in-person and online</li>
+                    </ul>
+                    <a class="text-link" href="impact.html">How sponsorship works →</a>
+                </aside>
+            </div>
+        </section>
+
+        <!-- QUICK LINKS -->
+        <section class="section">
+            <div class="wrap">
+                <div class="grid">
+                    <article class="card">
+                        <h3>Sponsor a Child</h3>
+                        <p>$25/month subscription per child. Receive updates and see progress over time.</p>
+                        <a class="text-link" href="sponsor/index.html#child">Learn more →</a>
+                    </article>
+
+                    <article class="card">
+                        <h3>Sponsor an Family</h3>
+                        <p>$25/month subscription per family. Help provide essentials and dignity-focused care.</p>
+                        <a class="text-link" href="sponsor/index.html#family">Learn more →</a>
+                    </article>
+
+                    <article class="card">
+                        <h3>One-Time Donation</h3>
+                        <p>Give once to support urgent needs, supplies, events, and community care.</p>
+                        <a class="text-link" href="sponsor/index.html#one-time">Donate once →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- STORIES + EVENTS PREVIEW -->
+        <section class="section alt">
+            <div class="wrap split">
+                <div>
+                    <h2 class="section-title">Latest Stories</h2>
+                    <p class="section-lead">
+                        Short updates from children, familys, and volunteers—shared respectfully and with permission.
+                    </p>
+
+                    <div class="list-cards">
+                        <article class="mini">
+                            <h3>Volunteer Spotlight</h3>
+                            <p>How small weekly support created a big change for one family.</p>
+                            <a class="text-link" href="stories/index.html">Read more →</a>
+                        </article>
+                        <article class="mini">
+                            <h3>Monthly Impact Update</h3>
+                            <p>A quick look at where support went and what it provided.</p>
+                            <a class="text-link" href="impact.html">View impact →</a>
+                        </article>
+                    </div>
                 </div>
 
-                <h1 class="hero-title">
-                    <span class="script">Fund Raising &amp;</span>
-                    <span class="bold">Annual Report<br>Seminar</span>
-                </h1>
+                <div>
+                    <h2 class="section-title">Upcoming Events</h2>
+                    <p class="section-lead">Community events, fundraisers, and volunteer days.</p>
 
-                <div class="divider" aria-hidden="true">
-                    <span class="d-line"></span><span class="d-heart">&#9829;</span><span class="d-line"></span>
+                    <div class="list-cards">
+                        <article class="mini">
+                            <h3>Community Care Drive</h3>
+                            <p><strong>Date:</strong> TBD • Supplies + volunteer help needed.</p>
+                            <a class="text-link" href="events.html">See events →</a>
+                        </article>
+                        <article class="mini">
+                            <h3>Volunteer Orientation</h3>
+                            <p><strong>Date:</strong> Weekly • Learn how to get involved.</p>
+                            <a class="text-link" href="get-involved/index.html">Get involved →</a>
+                        </article>
+                    </div>
                 </div>
+            </div>
+        </section>
 
-                <p class="hero-lead">
-                    Together we can bring hope, care, and opportunity to orphaned children.
+        <!-- ABOUT / TRANSPARENCY TEASER -->
+        <section class="section">
+            <div class="wrap">
+                <h2 class="section-title">About ZewdituMeshesa</h2>
+                <p class="section-lead">
+                    Learn our mission, how we select profiles, and how funds are used with transparency.
                 </p>
 
-                <div class="hero-image" role="img" aria-label="Children at the annual celebration"></div>
+                <div class="grid two">
+                    <article class="card">
+                        <h3>Our Story &amp; Mission</h3>
+                        <p>Why ZewdituMeshesa exists and the values guiding how we support children and familys.</p>
+                        <a class="text-link" href="about/index.html">Read our story →</a>
+                    </article>
 
-                <div class="cta-row">
-                    <a href="#donate" class="btn btn-primary">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 C 4 14, 4 7, 8 6 C 11 5.5, 12 8, 12 9 C 12 8, 13 5.5, 16 6 C 20 7, 20 14, 12 21 Z" fill="currentColor"/></svg> Support the Mission
-                    </a>
-                    <a href="#about" class="btn btn-outline">
-                        <span class="i-circle">i</span> Learn More
-                    </a>
+                    <article class="card">
+                        <h3>Transparency</h3>
+                        <p>Clear information on how support is used and how impact is shared with sponsors.</p>
+                        <a class="text-link" href="about/index.html#transparency">View transparency →</a>
+                    </article>
                 </div>
-
-                <div class="floral" aria-hidden="true">
-                    <svg viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
-                        <g fill="#fff" stroke="#c89a3a" stroke-width="0.6">
-                            <circle cx="40" cy="70" r="20"/>
-                            <circle cx="78" cy="55" r="16"/>
-                            <circle cx="35" cy="100" r="14"/>
-                            <circle cx="85" cy="92" r="12"/>
-                        </g>
-                        <g fill="#c89a3a" opacity="0.4">
-                            <circle cx="40" cy="70" r="6"/>
-                            <circle cx="78" cy="55" r="4"/>
-                            <circle cx="35" cy="100" r="4"/>
-                            <circle cx="85" cy="92" r="3"/>
-                        </g>
-                    </svg>
-                </div>
-            </section>
-
-            <!-- GALLERY (one row of 4) -->
-            <section class="gallery" aria-label="Photo gallery">
-                <figure class="gallery-photo" data-tone="a"></figure>
-                <figure class="gallery-photo" data-tone="b"></figure>
-                <figure class="gallery-photo" data-tone="c"></figure>
-                <figure class="gallery-photo" data-tone="d"></figure>
-            </section>
-
-            <!-- FEATURE CARDS -->
-            <section class="features" id="work">
-                <article class="feature-card">
-                    <div class="icon-circle red" aria-hidden="true">
-                        <svg viewBox="0 0 32 32"><path d="M8 22 Q16 12 24 22 Q22 28 16 28 Q10 28 8 22 Z M16 16 C 12 12, 12 8, 14 7 C 15 6.5, 16 8, 16 9 C 16 8, 17 6.5, 18 7 C 20 8, 20 12, 16 16 Z" fill="currentColor"/></svg>
-                    </div>
-                    <div class="card-body">
-                        <h3>Fund Raising</h3>
-                        <p>Your generosity helps us provide essentials, support education, and create a brighter future for orphaned children.</p>
-                    </div>
-                </article>
-
-                <article class="feature-card">
-                    <div class="icon-circle gold" aria-hidden="true">
-                        <svg viewBox="0 0 32 32"><path d="M8 6 H22 L26 10 V26 H8 Z M11 12 H23 M11 16 H23 M11 20 H19" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
-                    </div>
-                    <div class="card-body">
-                        <h3>Annual Report</h3>
-                        <p>We are committed to transparency. Explore our annual report to see how your support creates measurable impact.</p>
-                    </div>
-                </article>
-
-                <article class="feature-card">
-                    <div class="icon-circle green" aria-hidden="true">
-                        <svg viewBox="0 0 32 32"><circle cx="11" cy="12" r="3" fill="currentColor"/><circle cx="21" cy="12" r="3" fill="currentColor"/><circle cx="16" cy="9" r="3.5" fill="currentColor"/><path d="M5 24 Q5 18 11 18 Q14 18 16 20 Q18 18 21 18 Q27 18 27 24 Z" fill="currentColor"/></svg>
-                    </div>
-                    <div class="card-body">
-                        <h3>Community Impact</h3>
-                        <p>Together with families, volunteers, and partners, we build stronger communities where children can thrive.</p>
-                    </div>
-                </article>
-            </section>
-
-            <!-- VALUES -->
-            <section class="values" id="about">
-                <h2 class="section-title">Our Values</h2>
-                <div class="values-grid">
-                    <div class="value">
-                        <span class="value-icon" aria-hidden="true">
-                            <svg viewBox="0 0 32 32"><path d="M6 22 Q6 18 10 18 L14 22 H18 L22 18 Q26 18 26 22 V26 H6 Z M16 12 C 12 8, 12 4, 14 3 C 15 2.5, 16 4, 16 5 C 16 4, 17 2.5, 18 3 C 20 4, 20 8, 16 12 Z" fill="currentColor"/></svg>
-                        </span>
-                        <h4>Compassion</h4>
-                        <p>We lead with love and empathy.</p>
-                    </div>
-                    <div class="value">
-                        <span class="value-icon" aria-hidden="true">
-                            <svg viewBox="0 0 32 32"><path d="M6 8 H14 Q16 8 16 10 V26 Q16 24 14 24 H6 Z M26 8 H18 Q16 8 16 10 V26 Q16 24 18 24 H26 Z" fill="currentColor"/></svg>
-                        </span>
-                        <h4>Education</h4>
-                        <p>We empower minds for tomorrow.</p>
-                    </div>
-                    <div class="value">
-                        <span class="value-icon" aria-hidden="true">
-                            <svg viewBox="0 0 32 32"><path d="M6 22 Q6 18 10 18 L14 22 H18 L22 18 Q26 18 26 22 V26 H6 Z M16 12 C 12 8, 12 4, 14 3 C 15 2.5, 16 4, 16 5 C 16 4, 17 2.5, 18 3 C 20 4, 20 8, 16 12 Z" fill="currentColor"/></svg>
-                        </span>
-                        <h4>Care</h4>
-                        <p>Support that nurtures.</p>
-                    </div>
-                    <div class="value">
-                        <span class="value-icon" aria-hidden="true">
-                            <svg viewBox="0 0 32 32"><circle cx="11" cy="12" r="3" fill="currentColor"/><circle cx="21" cy="12" r="3" fill="currentColor"/><circle cx="16" cy="9" r="3.5" fill="currentColor"/><path d="M5 24 Q5 18 11 18 Q14 18 16 20 Q18 18 21 18 Q27 18 27 24 Z" fill="currentColor"/></svg>
-                        </span>
-                        <h4>Community</h4>
-                        <p>Stronger together.</p>
-                    </div>
-                </div>
-            </section>
-
-            <!-- BOTTOM CTA -->
-            <section class="cta-band" id="donate">
-                <div class="floral cta-floral-l" aria-hidden="true">
-                    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-                        <g fill="#fff" stroke="#c89a3a" stroke-width="0.8" opacity="0.85">
-                            <circle cx="60" cy="100" r="28"/>
-                            <circle cx="100" cy="80" r="20"/>
-                            <circle cx="50" cy="150" r="18"/>
-                        </g>
-                        <g fill="#c89a3a" opacity="0.4">
-                            <circle cx="60" cy="100" r="7"/>
-                            <circle cx="100" cy="80" r="5"/>
-                            <circle cx="50" cy="150" r="5"/>
-                        </g>
-                    </svg>
-                </div>
-                <div class="floral cta-floral-r" aria-hidden="true">
-                    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-                        <g fill="#fff" stroke="#c89a3a" stroke-width="0.8" opacity="0.85">
-                            <circle cx="140" cy="100" r="28"/>
-                            <circle cx="100" cy="80" r="20"/>
-                            <circle cx="150" cy="150" r="18"/>
-                        </g>
-                        <g fill="#c89a3a" opacity="0.4">
-                            <circle cx="140" cy="100" r="7"/>
-                            <circle cx="100" cy="80" r="5"/>
-                            <circle cx="150" cy="150" r="5"/>
-                        </g>
-                    </svg>
-                </div>
-
-                <div class="cta-content">
-                    <h2 class="cta-title">Be a part of hope.<br>Be a part of change.</h2>
-                    <div class="divider on-dark" aria-hidden="true">
-                        <span class="d-line"></span><span class="d-heart">&#9829;</span><span class="d-line"></span>
-                    </div>
-                    <p class="cta-quote">
-                        Every act of kindness plants a seed of hope. Thank you for standing with our children.
-                    </p>
-                    <a href="#" class="btn btn-donate-large">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 C 4 14, 4 7, 8 6 C 11 5.5, 12 8, 12 9 C 12 8, 13 5.5, 16 6 C 20 7, 20 14, 12 21 Z" fill="currentColor"/></svg> Donate Now
-                    </a>
-                </div>
-            </section>
-
-        </main>
-
-        <!-- FOOTER -->
-        <footer class="site-footer" id="contact">
-            <div class="footer-brand">
-                <h3>Emma Zewditu Orphaned Children Fund</h3>
-                <p>Bringing hope, care, and opportunity to every child.</p>
             </div>
-            <a class="footer-item" href="tel:+251900000000">
-                <span class="footer-icon" aria-hidden="true">&#9742;</span>
-                <span>+251 9XX XXX XXX</span>
-            </a>
-            <a class="footer-item" href="mailto:info@emmazewditu.org">
-                <span class="footer-icon" aria-hidden="true">&#9993;</span>
-                <span>info@emmazewditu.org</span>
-            </a>
-            <div class="footer-item">
-                <span class="footer-icon" aria-hidden="true">&#9678;</span>
-                <span>Addis Ababa, Ethiopia</span>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <div>
+                <h2 class="footer-title">Contact</h2>
+                <p class="footer-text">
+                    <strong>Email:</strong> <a href="mailto:ZewdituMeshesa@example.com">ZewdituMeshesa@example.com</a><br />
+                    <strong>Phone:</strong> <a href="tel:15553361800">(555) 336-1800</a><br />
+                    <strong>Location:</strong> Seekonk, MA (example)
+                </p>
             </div>
-        </footer>
 
-        <!-- Floating donate button -->
-        <a href="#donate" class="fab-donate" aria-label="Donate now">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 C 4 14, 4 7, 8 6 C 11 5.5, 12 8, 12 9 C 12 8, 13 5.5, 16 6 C 20 7, 20 14, 12 21 Z" fill="currentColor"/></svg>
-        </a>
+            <div>
+                <h2 class="footer-title">Quick Links</h2>
+                <ul class="footer-links">
+                    <li><a href="sponsor/index.html">Sponsor/Donate</a></li>
+                    <li><a href="impact.html">Impact</a></li>
+                    <li><a href="get-involved/index.html">Volunteer</a></li>
+                    <li><a href="contact.html">Contact Page</a></li>
+                </ul>
+            </div>
 
-    </div>
+            <div>
+                <h2 class="footer-title">Note</h2>
+                <p class="footer-text">
+                    External links may lead to websites with different privacy policies and content. Please review third-party sites before sharing personal information.
+                </p>
+            </div>
+        </div>
 
-    <script src="main.js"></script>
+        <div class="wrap footer-bottom">
+            <p>© <span id="year">2026</span> ZewdituMeshesa Children &amp; Family Care • Last updated: <time datetime="2026-04-11">April 11, 2026</time></p>
+        </div>
+
+        <script>
+            document.getElementById("year").textContent = new Date().getFullYear();
+        </script>
+    </footer>
+
+    <script src="js/main.js"></script>
+
 </body>
 
 </html>
